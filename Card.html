@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Cards</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: "Gilroy", sans-serif;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+    }
+
+    #main {
+      padding: 20px;
+      width: 100%;
+      min-height: 100vh;
+      background-color: #222;
+      color: white;
+    }
+
+    form {
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    form input, form select, form textarea {
+      padding: 10px;
+      border: 1px solid #555;
+      border-radius: 5px;
+      outline: none;
+      flex: 1 1 200px;
+    }
+
+    form input[type="submit"] {
+      flex: 0 0 auto;
+      padding: 12px 22px;
+      background-color: rgb(81, 159, 112);
+      color: white;
+      font-weight: 600;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    form input[type="submit"]:hover {
+      background-color: red;
+    }
+
+    .card {
+      width: 280px;
+      color: white;
+      margin: 15px;
+      border-radius: 10px;
+      display: inline-block;
+      padding: 20px;
+      border: 2px solid #555;
+      background-color: #333;
+      vertical-align: top;
+    }
+
+    .profile {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      overflow: hidden;
+      border: 2px solid #777;
+    }
+
+    .profile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin-top: 5px;
+      font-size: 18px;
+    }
+
+    .card h5 {
+      margin-top: 3px;
+      font-size: 14px;
+      font-weight: normal;
+      color: #ccc;
+    }
+
+    .card p {
+      font-size: 13px;
+      margin-top: 5px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div id="main">
+    <form>
+      <input type="text" placeholder="First Name" required>
+      <input type="text" placeholder="Last Name" required>
+      <select required>
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+      <input type="text" placeholder="Occupation" required>
+      <input type="date" placeholder="DOB" required>
+      <input type="text" placeholder="Phone Number" required>
+      <textarea placeholder="Address" rows="2" required></textarea>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Profile Pic URL" required>
+      <input type="submit" value="Add Card">
+    </form>
+  </div>
+
+  <script src="Card.js"></script>
+</body>
+</html>
